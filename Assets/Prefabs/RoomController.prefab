@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6377590937406983853
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4195261462570965633}
+  - component: {fileID: 8951880314450130142}
+  m_Layer: 0
+  m_Name: RoomController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4195261462570965633
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6377590937406983853}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.4201038, y: 0.6394491, z: -2.0568466}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8951880314450130142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6377590937406983853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4331dd351b1fdea479ac9535f48424d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  malePrefab: {fileID: 1175941312595886843, guid: aa05646811a37e44abe2581a9fa47761,
+    type: 3}
+  malePrefab2: {fileID: 2219364376837240433, guid: 375195d85ec203e43b28cd067f59d25b,
+    type: 3}
+  femalePrefab: {fileID: 7779450988664144394, guid: d09629187da9a234a97a9bd46eef4510,
+    type: 3}
+  femalePrefab2: {fileID: 3949562905413423411, guid: 0a34469a95ba117419725ac98f307520,
+    type: 3}
+  naoPrefabFemale: {fileID: 1141315157297402587, guid: c20dd81e0d845334eacd2e77bdc93f38,
+    type: 3}
+  naoPrefabFemale2: {fileID: 7896939644459398022, guid: 37d5546b9d8a2e64e8639f635edc3401,
+    type: 3}
+  naoPrefabFemale3: {fileID: 8867998829932494139, guid: 9bfb990ca78fcbf47b61ee020775a046,
+    type: 3}
+  naoPrefabMale: {fileID: 7918229586573327951, guid: e1b2950c9be6c0a41972e4f7d20ba003,
+    type: 3}
+  naoPrefabMale2: {fileID: 513542660084184859, guid: 726ea2faa0db3404f9842717e57dd455,
+    type: 3}
+  naoPrefabMale3: {fileID: 8540905671301610053, guid: ba47f85244757964a9406e5b6d79fbe4,
+    type: 3}
+  aiPrefab: {fileID: 1141315157297402587, guid: ce2f68ba5b462a241aa3ec2bf43aab1a,
+    type: 3}
+  aiPrefab2: {fileID: 293038976728953794, guid: 5006ed9f0b3fe8d4182d1e2d6ce4c0b8,
+    type: 3}
+  aiPrefab3: {fileID: 293038976728953794, guid: 972e959ed6744304892c2a59a112d241,
+    type: 3}
+  waitForTrainingFinished: 0

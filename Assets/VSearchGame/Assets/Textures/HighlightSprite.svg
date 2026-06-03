@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="100"
+   height="100"
+   viewBox="0 0 26.458333 26.458333"
+   version="1.1"
+   id="svg5"
+   inkscape:export-filename="highlightSprite.png"
+   inkscape:export-xdpi="491.51999"
+   inkscape:export-ydpi="491.51999"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   sodipodi:docname="HighlightSprite.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="7.319248"
+     inkscape:cx="49.253694"
+     inkscape:cy="59.159083"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path61"
+       style="fill:#ffffff;stroke-width:0.258799"
+       d="M 13.229167,0.28919182 A 12.939974,12.939974 0 0 0 0.28919182,13.229167 12.939974,12.939974 0 0 0 13.229167,26.169141 12.939974,12.939974 0 0 0 26.169141,13.229167 12.939974,12.939974 0 0 0 13.229167,0.28919182 Z m 0,1.59121258 A 11.34883,11.34883 0 0 1 24.577929,13.229167 11.34883,11.34883 0 0 1 13.229167,24.577929 11.34883,11.34883 0 0 1 1.8804044,13.229167 11.34883,11.34883 0 0 1 13.229167,1.8804044 Z" />
+  </g>
+</svg>

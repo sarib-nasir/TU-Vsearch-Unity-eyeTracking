@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2bb248c2fe382b449c65b34de40a220, type: 3}
+  m_Name: BaseExpConfig
+  m_EditorClassIdentifier: 
+  VP_Nummer: E11
+  AvatarNumberSelf: 9
+  reliabilitiesPerPerson0IsPlayer:
+  - 0
+  - 0.3
+  - 0.6
+  - 0.9
+  Condition: 9
+  DeskHeight: 75
+  amountDistractorsPerPerson: 6
+  amountTargetsPerPerson: 1
+  trialsDuration: 3
+  waitDurationBetweenTrials: 2
+  breakDurationInSek: 10
+  experimentName: AmisVRFun_toChange!
+  amountBlocks: 2
+  amountTrialsPerBlocks: -1567
+  amountTrialsInTraining: 1
+  hasDisappearingTargets: 1
+  disappearingAfter: 1
+  highlightDurationRedCircle: 0.5
+  robotDoTalk: 0
+  ShowEyeHighlightSprite: 1
+  ShowTargetHitSprite: 0
+  ShowTargetMissDistractorSprite: 0

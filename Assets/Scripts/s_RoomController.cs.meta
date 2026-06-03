@@ -1,0 +1,37 @@
+fileFormatVersion: 2
+guid: 4331dd351b1fdea479ac9535f48424d8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - malePrefab: {fileID: 1175941312595886843, guid: aa05646811a37e44abe2581a9fa47761,
+      type: 3}
+  - malePrefab2: {fileID: 2219364376837240433, guid: 375195d85ec203e43b28cd067f59d25b,
+      type: 3}
+  - femalePrefab: {fileID: 7779450988664144394, guid: d09629187da9a234a97a9bd46eef4510,
+      type: 3}
+  - femalePrefab2: {fileID: 3949562905413423411, guid: 0a34469a95ba117419725ac98f307520,
+      type: 3}
+  - naoPrefabFemale: {fileID: 1141315157297402587, guid: c20dd81e0d845334eacd2e77bdc93f38,
+      type: 3}
+  - naoPrefabFemale2: {fileID: 7896939644459398022, guid: 37d5546b9d8a2e64e8639f635edc3401,
+      type: 3}
+  - naoPrefabFemale3: {fileID: 8867998829932494139, guid: 9bfb990ca78fcbf47b61ee020775a046,
+      type: 3}
+  - naoPrefabMale: {fileID: 1141315157297402587, guid: c20dd81e0d845334eacd2e77bdc93f38,
+      type: 3}
+  - naoPrefabMale2: {fileID: 7896939644459398022, guid: 37d5546b9d8a2e64e8639f635edc3401,
+      type: 3}
+  - naoPrefabMale3: {fileID: 8867998829932494139, guid: 9bfb990ca78fcbf47b61ee020775a046,
+      type: 3}
+  - aiPrefab: {fileID: 1141315157297402587, guid: ce2f68ba5b462a241aa3ec2bf43aab1a,
+      type: 3}
+  - aiPrefab2: {fileID: 1141315157297402587, guid: ce2f68ba5b462a241aa3ec2bf43aab1a,
+      type: 3}
+  - aiPrefab3: {fileID: 1141315157297402587, guid: ce2f68ba5b462a241aa3ec2bf43aab1a,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

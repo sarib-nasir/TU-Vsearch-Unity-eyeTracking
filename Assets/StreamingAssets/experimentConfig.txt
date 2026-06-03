@@ -1,0 +1,28 @@
+{
+    "VP_Nummer": "E11",
+    "AvatarNumberSelf": 9,
+    "reliabilitiesPerPerson0IsPlayer": [
+        0.0,
+        0.30000001192092898,
+        0.6000000238418579,
+        0.8999999761581421
+    ],
+    "Condition": 9,
+    "DeskHeight": 75.0,
+    "amountDistractorsPerPerson": 6,
+    "amountTargetsPerPerson": 1,
+    "trialsDuration": 3.0,
+    "waitDurationBetweenTrials": 2.0,
+    "breakDurationInSek": 10.0,
+    "experimentName": "AmisVRFun_toChange!",
+    "amountBlocks": 2,
+    "amountTrialsPerBlocks": -1567,
+    "amountTrialsInTraining": 1,
+    "hasDisappearingTargets": true,
+    "disappearingAfter": 1.0,
+    "highlightDurationRedCircle": 0.5,
+    "robotDoTalk": false,
+    "ShowEyeHighlightSprite": true,
+    "ShowTargetHitSprite": false,
+    "ShowTargetMissDistractorSprite": false
+}

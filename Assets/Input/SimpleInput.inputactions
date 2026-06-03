@@ -1,0 +1,45 @@
+{
+    "name": "SimpleInput",
+    "maps": [
+        {
+            "name": "base",
+            "id": "6e84d37b-e08e-4f27-b547-58fc1231ad94",
+            "actions": [
+                {
+                    "name": "key",
+                    "type": "Button",
+                    "id": "05c59eba-8b93-470c-b821-8c5e5fea24f1",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "9b75657f-dd4e-45d7-b0db-4bc25eb377e4",
+                    "path": "<ViveController>{LeftHand}/triggerPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "key",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6ca6a46c-3173-4a84-af29-5aeb031d12fa",
+                    "path": "<ViveController>{RightHand}/triggerPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "key",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

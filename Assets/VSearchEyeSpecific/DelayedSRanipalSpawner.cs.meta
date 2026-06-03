@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 687a49eb088f442459a86aecabbd216d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sRanipalPrefabRef: {fileID: 1707266662751158, guid: f676e25d0fcd1ec4fa22af3017316de9,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

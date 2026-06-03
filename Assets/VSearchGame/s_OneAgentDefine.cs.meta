@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: bf535385f526c5e4cac5dc92ccf700c6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - textToSay: {instanceID: 0}
+  - IAmReadySayFile: {fileID: 8300000, guid: 6d4783685145e9d448b6e6192ff0da45, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
